@@ -1,0 +1,6 @@
+{
+  "appId": "ma.maktabi.app",
+  "appName": "مكتبي",
+  "webDir": "www",
+  "android": { "backgroundColor": "#f3f6f5" }
+}
